@@ -1,5 +1,5 @@
 # career-ops-webui
-adds a webui to career ops
+A Web UI for [career-ops](https://github.com/santifer/career-ops).
 
 ## React + Vite
 
